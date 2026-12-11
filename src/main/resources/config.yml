@@ -1,0 +1,5 @@
+messages:
+  no-permission: "&cYou do not have permission to do that!"
+  specify-player: "&cPlease specify a player!"
+  player-not-found: "&cPlayer %player% was not found on this server!"
+  teleported: "&aYou have been switched to Spectator mode and teleported to &e%player%"

@@ -1,0 +1,8 @@
+name: ReportSystemTeleporter
+version: '${version}'
+
+main: me.AnursHUB.reportSystemTeleporter.ReportSystemTeleporter
+api-version: '1.20'
+commands:
+  stp:
+    description: Teleport in spectator mode
