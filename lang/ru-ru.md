@@ -39,6 +39,7 @@
 | `messages.specify-player` | `String` | Ошибка при вводе `/stp` без указания ника игрока. | `"&cPlease specify a player!"` |
 | `messages.player-not-found` | `String` | Уведомление, если игрок `%player%` не найден на текущем сервере. | `"&cPlayer %player% was not found on this server!"` |
 | `messages.teleported` | `String` | Сообщение об успешной телепортации в режиме наблюдателя. | `"&aYou have been switched to Spectator mode and teleported to &e%player%"` |
+| `settings.auto-check-update` | `boolean` | Включает автоматическую фоновую проверку обновлений при запуске прокси. | `true` |
 
 ---
 

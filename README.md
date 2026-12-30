@@ -40,6 +40,7 @@ The configuration file generates automatically at: `plugins/ReportSystemTeleport
 | `messages.specify-player` | `String` | Error message when `/stp` is executed without arguments. | `"&cPlease specify a player!"` |
 | `messages.player-not-found` | `String` | Notification when `%player%` is offline on the current server. | `"&cPlayer %player% was not found on this server!"` |
 | `messages.teleported` | `String` | Confirmation message sent upon successful Spectator teleportation. | `"&aYou have been switched to Spectator mode and teleported to &e%player%"` |
+| `settings.auto-check-update` | `boolean` | Enables automatic asynchronous update checks on proxy startup. | `true` |
 
 ---
 
