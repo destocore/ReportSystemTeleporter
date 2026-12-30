@@ -38,8 +38,8 @@ public final class ReportSystemTeleporter extends JavaPlugin implements Listener
         Bukkit.getScheduler().runTaskAsynchronously(this, () -> {
             UpdateChecker checker = new UpdateChecker(this);
             String updateUrl = checker.updateCheck(
-                    "https://githubusercontent.com",
-                    "https://github.com"
+                    "https://raw.githubusercontent.com/destocore/ReportSystemTeleporter/refs/heads/master/.data/LastVersion.txt",
+                    "https://github.com/destocore/ReportSystemTeleporter/releases/latest"
             );
             if (updateUrl != null) {
                 getLogger().info("New version available! Download: " + updateUrl);
