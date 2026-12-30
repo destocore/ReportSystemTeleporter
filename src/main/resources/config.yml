@@ -3,3 +3,7 @@ messages:
   specify-player: "&cPlease specify a player!"
   player-not-found: "&cPlayer %player% was not found on this server!"
   teleported: "&aYou have been switched to Spectator mode and teleported to &e%player%"
+  join: "&e%player% joined the game"
+
+settings:
+  auto-check-update: true
